@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lễ vu quy sắc đỏ | KIN</title>
+<meta name="description" content="Áo dài trắng giữa hoa đỏ, mâm quả trao tay, ba mẹ cười thật hiền.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-du-an="gia-tien-do">
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="index.html#dau-trang" data-brand></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+    <div class="menu" id="menu">
+      <nav>
+        <a href="index.html#gioi-thieu" data-en="About">Giới thiệu</a>
+        <a href="index.html#nang-luc" data-en="Our team">Đội ngũ</a>
+        <a href="index.html#ly-do" data-en="Why Kin">Tại sao là Kin</a>
+        <a href="index.html#goi-dich-vu" data-en="Packages">Gói dịch vụ</a>
+        <a class="on" href="index.html#du-an" data-en="Projects">Dự án</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
+        <button type="button" data-lang="vi" aria-label="Tiếng Việt">VI</button><i>/</i><button type="button" data-lang="en" aria-label="English">EN</button>
+      </div>
+      <a class="btn fill" href="index.html#lien-he" data-en="Contact">Liên hệ</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="soft intro">
+    <div class="wrap">
+      <a class="back" href="index.html#du-an" data-en="All projects">Tất cả dự án</a>
+      <div class="split project">
+        <div>
+          <p class="draft" id="nhap" data-en="Draft: confirm the size, role and work before publishing">Bản nháp: cần xác nhận quy mô, vai trò và phần việc trước khi đăng</p>
+          <h1 id="ten"></h1>
+          <p class="opening" id="mo-dau"></p>
+          <dl class="facts" id="thong-tin"></dl>
+          <div class="bang-mau" id="bang-mau" hidden></div>
+        </div>
+        <div class="print" id="anh-bia"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <h2 data-en="What the team did">Team đã làm gì</h2>
+      <div>
+        <div id="viec"></div>
+        <a class="more-link" id="goi" data-en="See the matching package">Xem gói dịch vụ tương ứng</a>
+      </div>
+    </div>
+    <div class="wrap grid photos" id="anh"></div>
+  </section>
+
+  <section class="soft">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-en="More projects">Dự án khác</h2>
+        <a class="btn fill" href="index.html#lien-he" data-en="Tell us about your wedding">Kể về đám cưới của bạn</a>
+      </div>
+      <div class="grid" id="khac"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="soft"><div class="wrap"><p class="sign" data-tagline></p>
+<p>© <span id="year"></span> <span data-brand></span></p></div></footer>
+
+<dialog id="viewer" aria-label="Xem ảnh">
+  <button type="button" class="v-close" aria-label="Đóng">×</button>
+  <button type="button" class="v-prev" aria-label="Ảnh trước">←</button>
+  <img id="v-img" alt="">
+  <button type="button" class="v-next" aria-label="Ảnh sau">→</button>
+  <p id="v-cap" aria-live="polite"></p>
+</dialog>
+
+<script src="noi-dung.js"></script>
+<script src="du-an.js"></script>
+<script src="goi-dich-vu.js"></script>
+<script src="chung.js"></script>
+<script src="trang-du-an.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KIN | Wedding Planning &amp; Coordination</title>
+<meta name="description" content="KIN: ngày về chung một nhà, chỉ cần nhớ mình đã hạnh phúc. Lập kế hoạch và điều phối đám cưới: một đầu mối giữa hai gia đình và các đơn vị dịch vụ, từ buổi họp đầu tiên đến khi tiệc kết thúc.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Màn chào: hiện logo rồi mở trang chủ (mỗi lần ghé chỉ hiện một lần; bấm vào để bỏ qua) -->
+<div class="chao" id="chao" aria-hidden="true">
+  <p class="chao-logo" data-brand>KIN</p>
+  <p class="chao-cau" data-tagline>Ngày về chung một nhà,
+chỉ cần nhớ mình đã hạnh phúc.</p>
+</div>
+<script>
+  (() => {
+    const c = document.getElementById("chao");
+    let daXem = false;
+    try { daXem = sessionStorage.getItem("daChao"); sessionStorage.setItem("daChao", "1"); } catch {}
+    if (daXem || location.hash) return c.remove();
+    c.onclick = () => c.remove();
+    c.addEventListener("animationend", (e) => e.target === c && c.remove());
+  })();
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#dau-trang" data-brand></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+    <div class="menu" id="menu">
+      <nav>
+        <a href="#gioi-thieu" data-en="About">Giới thiệu</a>
+        <a href="#nang-luc" data-en="Our team">Đội ngũ</a>
+        <a href="#ly-do" data-en="Why Kin">Tại sao là Kin</a>
+        <a href="#goi-dich-vu" data-en="Packages">Gói dịch vụ</a>
+        <a href="#du-an" data-en="Projects">Dự án</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
+        <button type="button" data-lang="vi" aria-label="Tiếng Việt">VI</button><i>/</i><button type="button" data-lang="en" aria-label="English">EN</button>
+      </div>
+      <a class="btn fill" href="#lien-he" data-en="Contact">Liên hệ</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="dau-trang">
+    <img id="hero-img" alt="">
+    <div class="wrap hero-in">
+      <p class="status"><span></span><b data-en="Now booking">Đang nhận lịch</b></p>
+      <h1 data-brand></h1>
+      <p class="tagline" data-tagline></p>
+      <div class="actions">
+        <a class="btn ghost" href="#gioi-thieu" data-en="Read the story">Đọc câu chuyện</a>
+        <a class="btn fill" href="#lien-he" data-en="Contact">Liên hệ</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="dai" id="dai-anh">
+    <div class="dai-track"></div>
+    <button type="button" class="dai-truoc" aria-label="Ảnh trước">‹</button>
+    <button type="button" class="dai-sau" aria-label="Ảnh sau">›</button>
+  </div>
+
+  <section class="soft" id="gioi-thieu">
+    <div class="wrap story">
+      <div>
+      <p class="label" data-en="About">Giới thiệu</p>
+      <h2 data-en="Kin means family">Kin nghĩa là người nhà</h2>
+      <p data-en="We chose this name because every wedding begins with two families, and with the people who love you most.">Tụi mình chọn cái tên này vì đám cưới nào cũng bắt đầu từ hai gia đình, từ những người thương hai bạn nhất.</p>
+      <p class="lead" data-en="Kin is there so Mum can take a long look at her child, and the two of you can look at each other.">Kin ở đó để mẹ kịp ngắm con thật lâu, và để hai bạn kịp nhìn nhau.</p>
+      <div id="chuyen" hidden></div>
+      </div>
+      <div class="prints" id="anh-gioi-thieu" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section id="nang-luc">
+    <div class="wrap">
+      <p class="label" data-en="Our team">Hồ sơ năng lực</p>
+      <h2 data-en="The people who will be beside you">Những người sẽ ở cạnh hai bạn</h2>
+      <p class="under wide" data-en="Kin's team has been through more than 50 weddings, from family rites to a 600-guest reception, and weddings across two cultures.">Đội ngũ Kin đã đi qua hơn 50 đám cưới, từ lễ gia tiên đến tiệc 600 khách, và cả những đám cưới hai văn hóa.</p>
+      <div class="team" id="doi-ngu"></div>
+    </div>
+  </section>
+
+  <section class="soft" id="ly-do">
+    <div class="wrap">
+      <div class="why">
+        <div>
+          <h2 data-en="Why Kin?">Tại sao lại là Kin?</h2>
+          <p class="dream" data-en="A wedding that feels whole, just as you dreamed it.">Một đám cưới trọn vẹn, như trong giấc mơ của hai bạn.</p>
+          <ul class="reasons">
+            <li><span data-en="Worried the day will not match what you pictured?">Kể một đằng, ngày cưới ra một nẻo?</span><strong data-en="Kin holds on to what you dreamed of.">Kin giữ đúng điều hai bạn từng mơ.</strong></li>
+            <li><span data-en="Phone ringing all through your big day?">Ngày vui mà điện thoại reo suốt?</span><strong data-en="Vendors call Kin. Your hands are for holding each other.">Các bên cứ gọi Kin. Tay hai bạn để nắm tay nhau.</strong></li>
+            <li><span data-en="Hate to see your parents rushing around?">Thương ba mẹ phải chạy ngược chạy xuôi?</span><strong data-en="That day, they only need to sit beside you.">Hôm đó, ba mẹ chỉ cần ngồi cạnh con.</strong></li>
+            <li><span data-en="Two families, two ways, and someone might feel left out?">Hai nhà hai nếp, sợ có người buồn lòng?</span><strong data-en="Kin asks each family first, so everyone feels cherished.">Kin hỏi trước từng nhà, để ai cũng thấy mình được trân trọng.</strong></li>
+            <li><span data-en="Who do you turn to if something goes wrong?">Lỡ có chuyện thì biết gọi ai?</span><strong data-en="Kin is right there, with more than 50 weddings of experience.">Kin ở ngay đó, với kinh nghiệm hơn 50 đám cưới.</strong></li>
+          </ul>
+        </div>
+        <div class="print" id="anh-ly-do" aria-hidden="true"></div>
+      </div>
+      <p class="promise" data-en="Years from now, you will not remember what the day cost. You will remember your parents smiling, and how happy you were.">Nhiều năm sau, hai bạn sẽ không nhớ ngày ấy tốn bao nhiêu. Chỉ nhớ ba mẹ đã cười, và mình đã hạnh phúc thế nào.</p>
+    </div>
+  </section>
+
+  <section id="goi-dich-vu">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="label" data-en="Packages">Gói dịch vụ</p>
+          <h2 data-en="Where would you like Kin to join you?">Hai nhà cần Kin từ đoạn nào?</h2>
+        </div>
+      </div>
+
+      <ul class="services">
+        <li><a href="goi-gia-tien.html">
+          <h3 data-en="Family rites">Lễ gia tiên</h3>
+          <p data-en="Setting out the offerings, seating both families, guiding you through each rite and timing the cars. For families who only need help with the ceremony.">Bày lễ vật, sắp xếp vị trí hai họ, nhắc dâu rể từng nghi thức và canh giờ xe hoa. Dành cho gia đình chỉ cần hỗ trợ phần nghi lễ.</p>
+          <span class="crew"><span data-en="4 people">4 nhân sự</span><b data-en="See full scope">Xem chi tiết</b></span>
+        </a></li>
+        <li><a href="goi-tiec-chinh.html">
+          <h3 data-en="Reception">Tiệc chính</h3>
+          <p data-en="Checking stage, sound and lighting, a short rehearsal, then running the programme with the MC and venue from guest arrival to the end of the party.">Kiểm tra sân khấu, âm thanh, ánh sáng, tổng duyệt ngắn, rồi phối hợp MC và nhà hàng theo kịch bản từ lúc đón khách đến khi tiệc kết thúc.</p>
+          <span class="crew"><span data-en="5–6 people">5–6 nhân sự</span><b data-en="See full scope">Xem chi tiết</b></span>
+        </a></li>
+        <li><a href="goi-tron-ngay.html">
+          <h3 data-en="Full day">Trọn ngày</h3>
+          <p data-en="One team from the family rites through travel to the venue, the ceremony or vows, and the reception.">Một đầu mối xuyên suốt: lễ gia tiên, di chuyển đến nơi đãi tiệc, lễ cưới hoặc Vows và tiệc cưới.</p>
+          <span class="crew"><span data-en="6 people">6 nhân sự</span><b data-en="See full scope">Xem chi tiết</b></span>
+        </a></li>
+        <li><a href="goi-planning.html">
+          <h3 data-en="Full planning">Full Wedding Planning</h3>
+          <p data-en="With you from the first idea: concept, vendors, budget, script and reception-day coordination. Family rites are booked separately.">Đồng hành từ lúc lên ý tưởng: concept, đơn vị dịch vụ, ngân sách, kịch bản và điều phối ngày tiệc. Lễ gia tiên tính riêng.</p>
+          <span class="crew"><span data-en="Set after consultation">Chốt sau tư vấn</span><b data-en="See full scope">Xem chi tiết</b></span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="soft" id="du-an">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="label" data-en="Selected projects">Dự án nổi bật</p>
+          <h2 data-en="Weddings Kin has been part of">Những đám cưới Kin từng chung vui</h2>
+        </div>
+        <p class="note" data-en="Weddings I have worked on. Select one to read more.">Những đám cưới mình từng tham gia. Bấm vào để đọc tiếp.</p>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="more"><button class="btn line" type="button" id="more" data-en="Show more" hidden>Xem thêm</button></div>
+    </div>
+  </section>
+
+  <section class="wine" id="lien-he">
+    <div class="wrap split">
+      <div>
+        <p class="label" data-en="Contact">Thông tin liên hệ</p>
+        <h2 data-en="Contact Kin today for a closer consultation">Liên hệ Kin ngay để được tư vấn kỹ hơn</h2>
+      </div>
+      <dl class="contact" id="contact"></dl>
+    </div>
+  </section>
+</main>
+
+<footer class="soft"><div class="wrap"><p class="sign" data-tagline></p>
+<p>© <span id="year"></span> <span data-brand></span></p></div></footer>
+
+<script src="noi-dung.js"></script>
+<script src="du-an.js"></script>
+<script src="chung.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
