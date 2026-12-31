@@ -304,3 +304,24 @@ dialog :focus-visible { outline-color: #fff; }
 @keyframes chao-hien { from { opacity: 0; transform: translateY(14px); } }
 @keyframes chao-tat { to { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .chao { display: none; } }
+
+/* ---------- Năng lực, lộ trình, bảng so sánh gói ---------- */
+.so { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 48px; padding: 0; list-style: none; }
+.so li { padding-top: 20px; border-top: 1px solid var(--gold); }
+.so b { display: block; font: 300 clamp(48px, 6vw, 76px)/1 var(--serif); color: var(--brand); }
+.so span { display: block; margin-top: 10px; max-width: 28ch; color: var(--muted); font-size: 14px; }
+.bang-ten { margin-top: 80px; }
+.bang-goi { margin-top: 24px; overflow-x: auto; }
+.bang-goi table { width: 100%; min-width: 600px; border-collapse: collapse; font-size: 14px; }
+.bang-goi th, .bang-goi td { padding: 16px 12px; border-bottom: 1px solid var(--rule); text-align: center; vertical-align: middle; font-weight: 300; }
+.bang-goi thead th { font: 400 20px/1.3 var(--serif); }
+.bang-goi tbody th { text-align: left; }
+.bang-goi .co { color: var(--brand); }
+.bang-goi .khong { color: var(--muted); }
+.lo-trinh { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 32px; margin: 56px 0 40px; padding: 0; list-style: none; }
+.lo-trinh li { padding-top: 24px; border-top: 1px solid var(--rule); }
+.lo-trinh .khi { display: block; margin-bottom: 8px; color: var(--muted); font-size: 11px; letter-spacing: .22em; text-transform: uppercase; }
+.lo-trinh h3 { font-size: 26px; }
+.lo-trinh p { margin-top: 10px; font-size: 14px; }
+@media (max-width: 1080px) { .lo-trinh { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px) { .so, .lo-trinh { grid-template-columns: 1fr; gap: 28px; } .bang-goi tbody th { min-width: 160px; } }

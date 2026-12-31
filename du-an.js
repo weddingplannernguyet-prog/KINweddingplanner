@@ -21,10 +21,16 @@ const DU_AN = {
     loai: "Planning",
     goi: "planning",
     moDau: ["Rèm nhung, hoa lan đỏ, đèn chụp tua rua. Một ngày cưới như bước ra từ sân khấu cổ điển.", "Velvet drapes, red orchids and fringed lamps. A wedding day that felt like a classic stage."],
-    quyMo: null,
+    quyMo: ["Khoảng 350 khách", "About 350 guests"],
     diaDiem: ["White Palace Hoàng Văn Thụ", "White Palace Hoàng Văn Thụ"],
-    vaiTro: null,
+    vaiTro: ["Wedding Planning", "Wedding Planning"],
     viec: [],
+    chuyen: [
+      { ten: ["Cặp đôi muốn gì", "What they wanted"], mo: ["Một ngày cưới mang chất sân khấu cổ điển: lụa, hoa đỏ và ánh đèn ấm, từ lễ gia tiên đến tiệc tối trong cùng một ngày.", "A day with a classic-theatre mood: silk, red flowers and warm lamplight, from the morning rites to dinner."] },
+      { ten: ["Tám tháng chuẩn bị", "Eight months of planning"], mo: ["Từ tháng 4 đến tháng 12, Kin chia việc thành 10 chặng với 73 đầu việc, mỗi việc có người phụ trách và hạn rõ ràng.", "From April to December: 73 tasks across 10 stages, each with an owner and a date."] },
+      { ten: ["Một đầu mối cho mọi bên", "One point of contact"], mo: ["Kin theo dõi ngân sách và 18 hợp đồng: sảnh tiệc, trang trí, quay chụp, MC, makeup, thiệp, ban nhạc, photobooth, trang phục.", "We tracked the budget and 18 contracts: venue, décor, photo, MC, make-up, stationery, band, photobooth and outfits."] },
+      { ten: ["Trong ngày cưới", "On the day"], mo: ["Chụp first look, tổng duyệt, đón khách, nghi thức cắt bánh và rót rượu, ban nhạc, trò chơi và tung hoa. Hai bạn chỉ việc tận hưởng.", "First look, rehearsal, welcome, cake and champagne, live band, games and the bouquet toss. The couple just had to enjoy it."] },
+    ],
     anh: ["anh/du-an/do-nhung-1.jpg", "anh/du-an/do-nhung-2.jpg", "anh/du-an/do-nhung-3.jpg", "anh/du-an/do-nhung-4.jpg", "anh/du-an/do-nhung-5.jpg", "anh/du-an/do-nhung-6.jpg", "anh/du-an/do-nhung-7.jpg", "anh/du-an/do-nhung-8.jpg", "anh/du-an/do-nhung-9.jpg", "anh/du-an/do-nhung-10.jpg"],
   },
 

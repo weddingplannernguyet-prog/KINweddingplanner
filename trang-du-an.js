@@ -69,6 +69,7 @@ function renderPage() {
   $("#anh-bia").replaceChildren(button(P.anh[0], 0));
   $("#anh").replaceChildren(...P.anh.slice(1).map((src, i) => button(src, i + 1)));
 
+  if (P.chuyen && $("#cau-chuyen")) $("#cau-chuyen").replaceChildren(...P.chuyen.map((c) => el("div", {}, el("h3", { textContent: t(c.ten) }), el("p", { textContent: t(c.mo) }))));
   $("#viec").closest(".split").hidden = !P.viec.length;
   $("#viec").replaceChildren(list(P.viec));
   $("#goi").href = GOI[P.goi].link;
