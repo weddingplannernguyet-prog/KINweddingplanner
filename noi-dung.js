@@ -21,6 +21,9 @@ const NOI_DUNG = {
     en: [],
   },
 
+  // Nhạc nền: chép file MP3 vào thư mục của web rồi ghi tên vào đây, ví dụ "nhac.mp3". Để trống "" thì tắt nhạc.
+  nhacNen: "nhac.mp3",
+
   // Ảnh lớn đầu trang: nên dùng ảnh ngang, rộng từ 2000px
   anhDauTrang: "anh/bia-den-nhung.jpg",
 

@@ -12,20 +12,20 @@
 </head>
 <body>
 
-<!-- Màn chào: hiện logo rồi mở trang chủ (mỗi lần ghé chỉ hiện một lần; bấm vào để bỏ qua) -->
-<div class="chao" id="chao" aria-hidden="true">
+<!-- Màn chào: khách chạm để vào, nhạc bắt đầu từ đây (mỗi lần ghé chỉ hiện một lần) -->
+<div class="chao" id="chao" role="button" tabindex="0">
   <p class="chao-logo" data-brand>KIN</p>
   <p class="chao-cau" data-tagline>Ngày về chung một nhà,
 chỉ cần nhớ mình đã hạnh phúc.</p>
+  <p class="chao-vao" data-en="Tap to enter">Chạm để vào</p>
 </div>
 <script>
   (() => {
     const c = document.getElementById("chao");
     let daXem = false;
-    try { daXem = sessionStorage.getItem("daChao"); sessionStorage.setItem("daChao", "1"); } catch {}
+    try { daXem = sessionStorage.getItem("daChao"); } catch {}
     if (daXem || location.hash) return c.remove();
-    c.onclick = () => c.remove();
-    c.addEventListener("animationend", (e) => e.target === c && c.remove());
+    document.documentElement.classList.add("dang-chao");
   })();
 </script>
 
@@ -211,6 +211,7 @@ chỉ cần nhớ mình đã hạnh phúc.</p>
 <script src="noi-dung.js"></script>
 <script src="du-an.js"></script>
 <script src="chung.js"></script>
+<script src="nhac.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

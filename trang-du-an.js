@@ -34,6 +34,18 @@ viewer.addEventListener("touchend", (e) => {
 const key = document.body.dataset.duAn;
 const P = DU_AN[key];
 
+/* Khối "Điểm nhấn" ngay dưới phần mở đầu */
+function veDiemNhan(d) {
+  $("#diem-nhan")?.remove();
+  if (!d) return;
+  const kids = [el("p", { className: "label", textContent: t(["Điểm nhấn", "Highlight"]) })];
+  if (d.doi) kids.push(el("h2", { textContent: d.doi }));
+  kids.push(el("p", { className: "dn-cau", textContent: t(d.cau) }));
+  if (d.loi) kids.push(el("blockquote", {}, el("p", { textContent: t(d.loi) }), ...(d.ai ? [el("cite", { textContent: t(d.ai) })] : [])));
+  if (d.ekip) kids.push(el("p", { className: "dn-ekip" }, el("span", { textContent: t(["Cùng thực hiện", "Made together with"]) }), d.ekip));
+  $(".intro").after(el("section", { id: "diem-nhan", className: "diem-nhan" }, el("div", { className: "wrap" }, ...kids)));
+}
+
 function renderPage() {
   document.title = `${t(P.ten)} | ${D.tenThuongHieu}`;
   $("#ten").textContent = t(P.ten);
@@ -69,6 +81,7 @@ function renderPage() {
   $("#anh-bia").replaceChildren(button(P.anh[0], 0));
   $("#anh").replaceChildren(...P.anh.slice(1).map((src, i) => button(src, i + 1)));
 
+  veDiemNhan(P.diemNhan);
   if (P.chuyen && $("#cau-chuyen")) $("#cau-chuyen").replaceChildren(...P.chuyen.map((c) => el("div", {}, el("h3", { textContent: t(c.ten) }), el("p", { textContent: t(c.mo) }))));
   $("#viec").closest(".split").hidden = !P.viec.length;
   $("#viec").replaceChildren(list(P.viec));

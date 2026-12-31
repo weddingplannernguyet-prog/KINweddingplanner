@@ -305,3 +305,93 @@ const DU_AN = {
   },
 
 };
+
+/* =====================================================================
+   ĐIỂM NHẤN CỦA TỪNG TIỆC (hiện ngay dưới phần mở đầu của trang tiệc)
+   doi: tên cặp đôi · cau: điều đáng nhớ nhất · loi: lời trích · ekip: các bên cùng làm
+   Muốn bỏ điểm nhấn của tiệc nào thì xoá khối của tiệc đó.
+   ===================================================================== */
+const DIEM_NHAN = {
+  "tim-man": {
+    doi: "Lan Anh & Duy",
+    cau: ["Ngày 25.07.2026. Một buổi tiệc mà cả hai họ và bạn bè cùng cháy hết mình, còn lại là thật nhiều ấm áp.", "25 July 2026. A night when family and friends gave it everything, and the warmth stayed long after."],
+    loi: ["“Đám cưới đã khép lại, nhưng vẫn còn vẹn nguyên ở đó sự ấm áp, niềm vui và tình yêu thương của tất cả mọi người.”", "“The wedding is over, but everyone’s warmth, joy and love are still right there.”"],
+    ai: ["Lời cô dâu Lan Anh", "Lan Anh, the bride"],
+    ekip: "Thongte Wedding Decoration · HungHoang Production · Duyên Võ Makeup · Uni Bridal · Kim Bespoke",
+  },
+  "vuon-trang-vang": {
+    doi: "Rex & Rachel",
+    cau: ["Hai người từng nhiều lần lướt qua nhau ở tiệc cưới và nhà thờ, đến năm 2020 mới thật sự quen qua một nhóm bạn chung. Sáu năm sau, họ hẹn nhau trọn đời.", "They crossed paths many times at weddings and at church before truly meeting through friends in 2020. Six years later, they promised each other a lifetime."],
+    diaDiem: "Caravelle Sài Gòn",
+    ekip: "Hayes Studio · Phương Decor · Uni Bridal × VMan Tailor · Meo by An Tran · Thư Hoài Makeup · MC Huỳnh Minh",
+  },
+  "man-voan": {
+    doi: "Phương & Sang",
+    cau: ["Đủ đầy cảm xúc: lãng mạn, hạnh phúc, và cả những khoảnh khắc cháy hết mình.", "Every feeling at once: romance, joy, and moments of pure abandon."],
+    diaDiem: "Vạn Lộc Phát Palace",
+    ekip: "Dung Marry House · LV Team · Linh Nga Couture · Trịnh Hà My Makeup · MC Huỳnh Minh Sang",
+  },
+  "viet-an": {
+    doi: "Tuyết & Rohit",
+    cau: ["Hai nền văn hoá, hai truyền thống, một lời hẹn mãi mãi, được dẫn dắt bằng hai thứ tiếng.", "Two cultures, two traditions, one forever, hosted in two languages."],
+    diaDiem: "Holiday Inn & Suites Saigon Airport",
+    ekip: "Pliss Wedding Decor · GIA BAO Wedding · Lê Hoà Bridal · TIE Men · Hiền Hiền Makeup · MC song ngữ Xuân Mai",
+  },
+  "viet-sing": {
+    doi: "Thu Anh & Mario",
+    cau: ["Hai quê nhà, hai nền văn hoá, một tình yêu. Từ Việt Nam đến Singapore, bắt đầu bên bến sông Mỹ Tho.", "Two hometowns, two cultures, one love. From Vietnam to Singapore, starting by the river in My Tho."],
+    diaDiem: "Cảng Du Thuyền Mỹ Tho",
+    ekip: "Đông Phương Wedding · Zoan Studio · Em Mer Bridal · CIEL Bridal · Ha Ni MUA · MC song ngữ Xuân Mai",
+  },
+  "den-giang": {
+    doi: "Xuân Mỹ & Tarkan",
+    cau: ["Một đám cưới nhỏ, thân mật, như một chuyến đi xa cùng những người thương nhất.", "A small, intimate wedding that felt like a getaway with the people they love most."],
+    diaDiem: "Lan Anh Garden",
+    ekip: "Kiwi Wedding Film · Lâm Thùy Giang Makeup · 2Q Studio",
+  },
+  "rem-do": {
+    doi: "Hương & Khôi",
+    cau: ["Chiếc váy cô dâu được may lại theo đúng mẫu nàng mơ. Đến lúc ba nắm tay con gái trao đi, chú rể không kìm được nước mắt.", "Her gown was remade from the very design she dreamed of. When her father gave her away, the groom could not hold back his tears."],
+    diaDiem: "Bảo Lộc, Lâm Đồng",
+    ekip: "DUN Event Decoration · Toe Studio · Rum Makeup · QuynhRii Bridal",
+  },
+  "giao-duong": {
+    doi: "Giang & Hiếu",
+    cau: ["Khoảnh khắc thiêng liêng khi hai người nắm tay nhau, chọn ở bên nhau trước gia đình.", "The sacred moment of taking each other's hand and choosing one another before their families."],
+    loi: ["“United in love, guided by God.”", "“United in love, guided by God.”"],
+    ekip: "Norman Wed · Le Nhi Makeup · Em Mer Bridal · Elle Flora",
+  },
+  "gia-tien-do": {
+    doi: "Trường Thịnh & Quỳnh Hương",
+    cau: ["Lễ gia tiên ấm cúng, trọn vẹn từng nghi thức giữa hai gia đình.", "A warm family ceremony, every rite given its moment."],
+    ekip: "HayDay Media",
+  },
+  "gia-tien-hong": {
+    cau: ["Bàn gia tiên phủ trắng, điểm voan hồng và những chuỗi ngọc trai buông mềm: vẫn là nét truyền thống, theo một cách rất hiện đại.", "A white ancestral table with blush voile and loose strands of pearls: tradition, told in a modern way."],
+    ekip: "Elle Flora Hoa Tươi Mãi Mãi",
+  },
+  "tra-le-xanh": {
+    cau: ["Một buổi trà lễ gọn gàng, ấm áp, trọn vẹn. Không cần nhiều, chỉ cần đủ.", "A tea ceremony that was simple, warm and complete. Nothing extra, nothing missing."],
+    ekip: "Phúc Vicky Đỗ Decor · Áo dài Ngô Mạnh Đông Đông · Zuy Nguyen Makeup · Thien Wu Kha Luong",
+  },
+  "hen-uoc": {
+    doi: "Phước & Yến",
+    cau: ["Một đám cưới thân mật, nơi phần được nhớ nhất là lời thề cô dâu tự viết.", "An intimate wedding, remembered most for the vows the bride wrote herself."],
+    loi: ["“Biến hiện tại của em thành bình yên.”", "“You turned my present into peace.”"],
+    ai: ["Trích lời thề của Yến", "From Yến's vows"],
+    diaDiem: "An Lâm Retreats",
+    ekip: "Elle Flora Hoa Tươi Mãi Mãi · HayDay Media · Lê Hoà Bridal · Kim Bespoke · Đinh Hương Make Up · MC Trúc Linh",
+  },
+  "hoa-trang": {
+    doi: "Mai Uyên & Martin",
+    cau: ["Tình yêu giúp ta trở thành con người mà ta vốn dĩ được sinh ra để trở thành.", "Love inspires us to become who we were always meant to be."],
+    loi: ["“Cám ơn team Châu lần nữa vì đã đồng hành và giúp buổi tiệc hôm đó diễn ra suôn sẻ.”", "“Thank you again, Châu’s team, for staying beside us and helping the day run smoothly.”"],
+    ai: ["Lời cô dâu Mai Uyên", "Mai Uyên, the bride"],
+    ekip: "Nấm Florist · Paul Flower · The Noir Team · Brides by Olivia · Lecia Bridal · Đinh Hương Make Up · MC Hoàng Tuấn · Rainbow Booth",
+  },
+};
+Object.entries(DIEM_NHAN).forEach(([k, v]) => {
+  if (!DU_AN[k]) return;
+  DU_AN[k].diemNhan = v;
+  if (v.diaDiem) DU_AN[k].diaDiem = [v.diaDiem, v.diaDiem];
+});
